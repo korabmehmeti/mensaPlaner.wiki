@@ -25,3 +25,6 @@ Rechstklick Projekt -> Team -> Show in history -> Auf den letzten Comic gehen ->
 ## Damit andere in den Branch wechseln können:
 	-> Team -> Switch To -> Other -> Remote tracking -> Checkout -> Checkout as new local branch
 	-> Jetzt kann der Branch und Team -> Switch TO ausgewählt werden
+
+# Code Quality Checker
+https://codeclimate.com/
